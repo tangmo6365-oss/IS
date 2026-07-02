@@ -1,0 +1,8 @@
+{
+  "name": "Remix: สรุปผลตรวจติดตามภายใน IA รพร.เดชอุดม",
+  "description": "ระบบสรุปผลการตรวจติดตามภายใน (Internal Audit) ระบบคุณภาพห้องปฏิบัติการทางการแพทย์ ตามมาตรฐาน ISO 15189:2022 และ ISO 15190:2020 โรงพยาบาลสมเด็จพระยุพราชเดชอุดม",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
